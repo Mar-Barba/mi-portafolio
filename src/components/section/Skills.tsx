@@ -63,12 +63,12 @@ const Skills = () => {
           height: '300px',
           background: isDarkMode 
             ? `linear-gradient(180deg, ${themeColors.background.gradientEnd} 0%, transparent 100%)`
-            : `linear-gradient(180deg, ${themeColors.colors.pink[25]} 0%, transparent 100%)`,
+            : `linear-gradient(180deg, ${themeColors.colors.sky[25]} 0%, transparent 100%)`,
           zIndex: 1
         }}
       />
       <div className="container mx-auto px-6 relative" style={{ zIndex: 2 }}>
-        <h2 className="text-4xl font-bold text-center mb-12" style={{ color: isDarkMode ? themeColors.colors.white : themeColors.colors.pink[500] }}>Skills</h2>
+        <h2 className="text-4xl font-bold text-center mb-12" style={{ color: isDarkMode ? themeColors.colors.white : themeColors.colors.sky[500] }}>Skills</h2>
         <div
           ref={domeContainerRef}
           className="relative w-full"
@@ -86,7 +86,7 @@ const Skills = () => {
             style={{
               background: isDarkMode
                 ? `radial-gradient(ellipse at center, transparent 40%, ${withAlpha(themeColors.colors.dark[900], 0.1)} 70%, ${withAlpha(themeColors.colors.dark[900], 0.6)} 90%, ${withAlpha(themeColors.colors.dark[900], 0.8)} 100%)`
-                : `radial-gradient(ellipse at center, transparent 40%, ${withAlpha(themeColors.colors.pink[50], 0.1)} 70%, ${withAlpha(themeColors.colors.pink[50], 0.6)} 90%, ${withAlpha(themeColors.colors.pink[50], 0.8)} 100%)`,
+                : `radial-gradient(ellipse at center, transparent 40%, ${withAlpha(themeColors.colors.sky[50], 0.1)} 70%, ${withAlpha(themeColors.colors.sky[50], 0.6)} 90%, ${withAlpha(themeColors.colors.sky[50], 0.8)} 100%)`,
               maskImage: 'radial-gradient(ellipse at center, black 50%, transparent 85%)',
               WebkitMaskImage: 'radial-gradient(ellipse at center, black 50%, transparent 85%)',
             }}

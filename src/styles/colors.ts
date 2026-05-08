@@ -11,19 +11,19 @@ export const colors = {
   black: '#000000',
   transparent: 'transparent',
 
-  // Primary Pink Palette
-  pink: {
-    25: '#FEF8FA',        // Very light pink transition color (rgb(254 248 250))
-    50: '#FFF5F7',        // Light pink background
-    100: '#FAE8ED',       // Lavender blush
-    200: '#FDD5DF',       // Mimi pink
-    300: '#EABEC3',       // Main dusty pink
-    400: '#D9A5AC',       // Darker dusty pink
-    500: '#C88B95',       // Even darker dusty pink
-    600: '#B8727C',       // Strong dusty pink
-    700: '#A6707B',       // Navigation text
-    800: '#8B5A65',       // Main text pink (WCAG AA)
-    900: '#6B4C57',       // Darkest pink
+  // Primary Baby Blue Palette
+  sky: {
+    25: '#F0F9FF',        // Alice Blue (muy clarito)
+    50: '#E0F2FE',        // Light Sky Blue
+    100: '#BAE6FD',       // Baby Blue claro
+    200: '#7DD3FC',       // Baby Blue medio
+    300: '#38BDF8',       // Sky Blue principal
+    400: '#0EA5E9',       // Deep Sky Blue
+    500: '#0284C7',       // Azure
+    600: '#0369A1',       // Lapislázuli claro
+    700: '#075985',       // Navigation text blue
+    800: '#0C4A6E',       // Main text blue
+    900: '#082F49',       // Darkest blue
   },
 
   // Dark theme colors

@@ -101,7 +101,7 @@ const Projects = () => {
           height: '150px',
           background: isDarkMode
             ? `linear-gradient(180deg, ${themeColors.background.gradientEnd} 0%, transparent 100%)`
-            : `linear-gradient(180deg, ${themeColors.colors.pink[25]} 0%, transparent 100%)`,
+            : `linear-gradient(180deg, ${themeColors.colors.sky[25]} 0%, transparent 100%)`,
           zIndex: 2
         }}
       />
@@ -110,7 +110,7 @@ const Projects = () => {
       <TooltipProvider delayDuration={200}>
         <div className="container mx-auto px-6 relative z-10">
           <div className="flex items-center justify-center gap-1 mb-4">
-            <h2 className="text-4xl font-bold" style={{ color: isDarkMode ? themeColors.colors.white : themeColors.colors.pink[500] }}>Projects</h2>
+            <h2 className="text-4xl font-bold" style={{ color: isDarkMode ? themeColors.colors.white : themeColors.colors.sky[500] }}>Projects</h2>
             <Tooltip>
               <TooltipTrigger asChild>
                 <button 
@@ -260,7 +260,7 @@ const Projects = () => {
               disabled={currentPage === 0}
               className="transition-all duration-200 hover:scale-110"
               style={{
-                color: isDarkMode ? themeColors.colors.pink[300] : themeColors.colors.pink[400],
+                color: isDarkMode ? themeColors.colors.sky[300] : themeColors.colors.sky[400],
                 opacity: currentPage === 0 ? 0.2 : 0.6,
                 cursor: currentPage === 0 ? 'not-allowed' : 'pointer',
                 background: 'none',
@@ -294,8 +294,8 @@ const Projects = () => {
                     height: '8px',
                     borderRadius: '4px',
                     backgroundColor: currentPage === i
-                      ? (isDarkMode ? themeColors.colors.pink[300] : themeColors.colors.pink[400])
-                      : (isDarkMode ? themeColors.colors.pink[300] : themeColors.colors.pink[400]),
+                      ? (isDarkMode ? themeColors.colors.sky[300] : themeColors.colors.sky[400])
+                      : (isDarkMode ? themeColors.colors.sky[300] : themeColors.colors.sky[400]),
                     opacity: currentPage === i ? 1 : 0.3,
                     cursor: 'pointer',
                     border: 'none',
@@ -311,7 +311,7 @@ const Projects = () => {
               disabled={currentPage === totalPages - 1}
               className="transition-all duration-200 hover:scale-110"
               style={{
-                color: isDarkMode ? themeColors.colors.pink[300] : themeColors.colors.pink[400],
+                color: isDarkMode ? themeColors.colors.sky[300] : themeColors.colors.sky[400],
                 opacity: currentPage === totalPages - 1 ? 0.2 : 0.6,
                 cursor: currentPage === totalPages - 1 ? 'not-allowed' : 'pointer',
                 background: 'none',
@@ -338,7 +338,7 @@ const Projects = () => {
           height: '150px',
           background: isDarkMode
             ? `linear-gradient(180deg, transparent 0%, ${themeColors.background.gradientEnd} 100%)`
-            : `linear-gradient(180deg, transparent 0%, ${themeColors.colors.pink[25]} 100%)`,
+            : `linear-gradient(180deg, transparent 0%, ${themeColors.colors.sky[25]} 100%)`,
           zIndex: 1
         }}
       />

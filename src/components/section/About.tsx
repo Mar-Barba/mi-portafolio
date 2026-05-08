@@ -238,7 +238,7 @@ const About = () => {
                 </Link>
               </div>
             </div>
-            <div className="hidden md:block" style={{ fontSize: '0.8rem', lineHeight: '1', fontFamily: 'monospace', minHeight: '150px', color: isDarkMode ? themeColors.primary : themeColors.colors.pink[500] }}>
+            <div className="hidden md:block" style={{ fontSize: '0.8rem', lineHeight: '1', fontFamily: 'monospace', minHeight: '150px', color: isDarkMode ? themeColors.primary : themeColors.colors.sky[500] }}>
               <pre>{asciiText}</pre>
             </div>
           </div>
@@ -249,7 +249,7 @@ const About = () => {
       <div className="py-8 md:py-12" style={{
         background: isDarkMode
           ? 'transparent'
-          : `linear-gradient(180deg, transparent 0%, ${withAlpha(themeColors.colors.pink[50], 0.5)} 50%, ${themeColors.colors.pink[25]} 100%)`
+          : `linear-gradient(180deg, transparent 0%, ${withAlpha(themeColors.colors.sky[50], 0.5)} 50%, ${themeColors.colors.sky[25]} 100%)`
       }}>
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex items-center justify-center relative min-h-[400px] md:min-h-[600px]">
@@ -413,7 +413,7 @@ const About = () => {
                     style={{
                       width: index === currentImageIndex ? '32px' : '12px',
                       height: '12px',
-                      backgroundColor: index === currentImageIndex ? themeColors.colors.pink[300] : (isDarkMode ? withAlpha(themeColors.colors.pink[300], 0.3) : themeColors.colors.dark[300])
+                      backgroundColor: index === currentImageIndex ? themeColors.colors.sky[300] : (isDarkMode ? withAlpha(themeColors.colors.sky[300], 0.3) : themeColors.colors.dark[300])
                     }}
                   />
                 </button>
@@ -424,11 +424,11 @@ const About = () => {
             <button
               className="absolute top-4 right-4 text-white rounded-full w-11 h-11 flex items-center justify-center transition-all duration-300 hover:scale-110 hover:rotate-90"
               style={{ 
-                backgroundColor: themeColors.colors.pink[500],
+                backgroundColor: themeColors.colors.sky[500],
                 transition: 'all 0.3s'
               }}
-              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = themeColors.colors.pink[600]}
-              onMouseLeave={(e) => e.currentTarget.style.backgroundColor = themeColors.colors.pink[500]}
+              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = themeColors.colors.sky[600]}
+              onMouseLeave={(e) => e.currentTarget.style.backgroundColor = themeColors.colors.sky[500]}
               aria-label="Close modal"
               onClick={(e) => {
                 e.stopPropagation();

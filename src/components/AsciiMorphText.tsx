@@ -39,11 +39,11 @@ const AsciiMorphText: React.FC<AsciiMorphTextProps> = ({ text }) => {
           if (iterations < 10) {
             span.textContent = chars[Math.floor(Math.random() * chars.length)];
             span.style.opacity = '1';
-            span.style.color = colors.pink[500]; // Darker dusty pink
+            span.style.color = colors.sky[500];
           } else {
             span.textContent = letter;
             span.style.opacity = '1';
-            span.style.color = colors.pink[600]; // Darker dusty pink
+            span.style.color = colors.sky[600]; 
             clearInterval(interval);
           }
           iterations++;

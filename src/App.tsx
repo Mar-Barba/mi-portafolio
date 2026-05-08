@@ -55,7 +55,7 @@ function HomePage() {
             height: '200px',
             background: isDarkMode 
               ? `linear-gradient(180deg, transparent 0%, ${themeColors.background.gradientEnd} 100%)`
-              : `linear-gradient(180deg, transparent 0%, ${themeColors.colors.pink[25]} 100%)`,
+              : `linear-gradient(180deg, transparent 0%, ${themeColors.colors.sky[25]} 100%)`,
             zIndex: 1
           }}
         />

@@ -57,7 +57,7 @@ const ProjectHeader: React.FC<ProjectHeaderProps> = ({
             const Icon = feature.icon;
             return (
               <div key={index} className="flex items-start gap-3">
-                <Icon className="h-5 w-5 mt-1 flex-shrink-0" style={{ color: themeColors.colors.pink[500] }} aria-hidden="true" />
+                <Icon className="h-5 w-5 mt-1 flex-shrink-0" style={{ color: themeColors.colors.sky[500] }} aria-hidden="true" />
                 <div>
                   <h3 className="font-semibold" style={{ color: themeColors.text.secondary }}>{feature.title}</h3>
                   <p className="text-sm" style={{ color: themeColors.text.secondary }}>{feature.description}</p>

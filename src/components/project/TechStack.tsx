@@ -18,8 +18,8 @@ const TechStack: React.FC<TechStackProps> = ({ technologies }) => {
           key={tech} 
           className="px-4 py-2 rounded-full text-sm font-medium" 
           style={{ 
-            backgroundColor: isDarkMode ? withAlpha(themeColors.colors.pink[300], 0.2) : themeColors.colors.pink[50], 
-            color: isDarkMode ? themeColors.colors.pink[300] : themeColors.text.pink
+            backgroundColor: isDarkMode ? withAlpha(themeColors.colors.sky[300], 0.2) : themeColors.colors.sky[50], 
+            color: isDarkMode ? themeColors.colors.sky[300] : themeColors.text.sky
           }}
         >
           {tech}

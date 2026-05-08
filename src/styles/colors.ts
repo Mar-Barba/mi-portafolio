@@ -1,8 +1,5 @@
 /**
- * Centralized Color Palette for Portfolio
- * 
- * This file contains all colors used throughout the application
- * organized by semantic meaning and theme variants.
+ * Centralized Color Palette for Portfolio - Baby Blue Edition
  */
 
 export const colors = {
@@ -11,60 +8,58 @@ export const colors = {
   black: '#000000',
   transparent: 'transparent',
 
-  // Primary Baby Blue Palette
+  // Primary Baby Blue Palette (Sustituye por completo al rosa)
   sky: {
-    25: '#F0F9FF',        // Alice Blue (muy clarito)
-    50: '#E0F2FE',        // Light Sky Blue
-    100: '#BAE6FD',       // Baby Blue claro
-    200: '#7DD3FC',       // Baby Blue medio
-    300: '#38BDF8',       // Sky Blue principal
-    400: '#0EA5E9',       // Deep Sky Blue
-    500: '#0284C7',       // Azure
-    600: '#0369A1',       // Lapislázuli claro
-    700: '#075985',       // Navigation text blue
-    800: '#0C4A6E',       // Main text blue
-    900: '#082F49',       // Darkest blue
+    25: '#F0F9FF',        
+    50: '#E0F2FE',        
+    100: '#BAE6FD',       
+    200: '#7DD3FC',       
+    300: '#38BDF8',      
+    400: '#0EA5E9',       
+    500: '#0284C7',       
+    600: '#0369A1',       
+    700: '#075985',       
+    800: '#0C4A6E',      
+    900: '#082F49',       
   },
 
   // Dark theme colors
   dark: {
-    50: '#F8FAFC',        // Almost white
-    100: '#F1F5F9',       // Very light gray
-    200: '#E2E8F0',       // Light gray
-    300: '#CBD5E1',       // Medium light gray
-    400: '#94A3B8',       // Medium gray
-    500: '#64748B',       // Neutral gray
-    600: '#475569',       // Medium dark gray
-    700: '#334155',       // Dark gray
-    800: '#1E293B',       // Very dark gray
-    900: '#0F172A',       // Almost black
-    950: '#020617',       // Darkest
+    50: '#F8FAFC',
+    100: '#F1F5F9',
+    200: '#E2E8F0',
+    300: '#CBD5E1',
+    400: '#94A3B8',
+    500: '#64748B',
+    600: '#475569',
+    700: '#334155',
+    800: '#1E293B',
+    900: '#0F172A',
+    950: '#020617',
   },
 
   // Semantic colors
   background: {
     light: {
       primary: '#FFFFFF',
-      secondary: '#FFF5F7',
-      gradient: 'linear-gradient(180deg, rgb(254 245 245) 0%, rgb(254 240 240) 50%, rgb(254 235 235) 100%)',
-      gradientEnd: 'rgb(254 235 235)', // End color of the main gradient for seamless transitions
+      secondary: '#F0F9FF',
+      gradient: 'linear-gradient(180deg, #F0F9FF 0%, #E0F2FE 50%, #BAE6FD 100%)',
+      gradientEnd: '#BAE6FD', 
       overlay: 'rgba(255, 255, 255, 0.5)',
-      // Section-specific gradients - mostly white with very light pink brush at edges
       sections: {
-        about: 'linear-gradient(180deg, rgb(255 255 255) 0%, rgb(254 250 252) 30%, #FEF8FA 100%)',
-        skills: 'linear-gradient(180deg, rgb(254 248 250) 0%, rgb(254 252 253) 30%, rgb(254 252 253) 70%, rgb(255 255 255) 100%)',
-        projects: 'linear-gradient(180deg, rgb(254 248 250) 0%, rgb(255 255 255) 15%, rgb(255 255 255) 85%, rgb(254 248 250) 100%)',
-        experience: 'linear-gradient(180deg, rgb(254 248 250) 0%, rgb(254 252 253) 25%, rgb(254 252 253) 75%, rgb(254 248 250) 100%)',
-        certifications: 'linear-gradient(180deg, rgb(255 255 255) 0%, rgb(255 255 255) 60%, rgb(254 252 253) 100%)',
+        about: 'linear-gradient(180deg, #FFFFFF 0%, #F0F9FF 30%, #E0F2FE 100%)',
+        skills: 'linear-gradient(180deg, #E0F2FE 0%, #F8FAFC 30%, #F8FAFC 70%, #FFFFFF 100%)',
+        projects: 'linear-gradient(180deg, #E0F2FE 0%, #FFFFFF 15%, #FFFFFF 85%, #E0F2FE 100%)',
+        experience: 'linear-gradient(180deg, #E0F2FE 0%, #F0F9FF 25%, #F0F9FF 75%, #E0F2FE 100%)',
+        certifications: 'linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 60%, #F0F9FF 100%)',
       },
     },
     dark: {
       primary: '#0F172A',
       secondary: '#1E293B',
       gradient: '#0A0F1B',
-      gradientEnd: '#0A0F1B', // Consistent dark background for seamless transitions
+      gradientEnd: '#0A0F1B',
       overlay: 'rgba(0, 0, 0, 0.7)',
-      // Dark mode sections maintain consistent dark background
       sections: {
         about: '#0A0F1B',
         skills: '#0A0F1B',
@@ -78,53 +73,53 @@ export const colors = {
   // Text colors
   text: {
     light: {
-      primary: '#1F2937',     // rgb(31, 41, 55)
-      secondary: '#4B5563',   // rgb(75, 85, 99)
-      tertiary: '#6B7280',    // rgb(107, 114, 128)
-      accent: '#8B5A65',      // Pink text
-      pink: '#BE185D',        // rgb(190, 24, 93)
+      primary: '#1F2937',
+      secondary: '#4B5563',
+      tertiary: '#6B7280',
+      accent: '#075985',      
+      pink: '#0EA5E9',        
     },
     dark: {
       primary: '#FFFFFF',
-      secondary: '#FDD5DF',
-      tertiary: '#EABEC3',
-      accent: '#D9A5AC',
-      pink: '#EABEC3',
+      secondary: '#BAE6FD',
+      tertiary: '#7DD3FC',
+      accent: '#38BDF8',
+      pink: '#7DD3FC',
     },
   },
 
   // Interactive elements
   interactive: {
     light: {
-      primary: 'rgba(234, 190, 195, 0.1)',
-      hover: 'rgba(234, 190, 195, 0.2)',
-      active: '#EABEC3',
-      focus: 'rgba(234, 190, 195, 0.3)',
+      primary: 'rgba(56, 189, 248, 0.1)',
+      hover: 'rgba(56, 189, 248, 0.2)',
+      active: '#38BDF8',
+      focus: 'rgba(56, 189, 248, 0.3)',
     },
     dark: {
-      primary: 'rgba(234, 190, 195, 0.1)',
-      hover: 'rgba(234, 190, 195, 0.2)',
-      active: '#EABEC3',
-      focus: 'rgba(234, 190, 195, 0.3)',
+      primary: 'rgba(56, 189, 248, 0.1)',
+      hover: 'rgba(56, 189, 248, 0.2)',
+      active: '#38BDF8',
+      focus: 'rgba(56, 189, 248, 0.3)',
     },
   },
 
   // Navigation specific
   navigation: {
     light: {
-      background: 'rgba(255, 232, 239, 0.4)',
-      backgroundScrolled: 'rgba(255, 232, 239, 0.6)',
-      border: 'rgba(255, 194, 209, 0.15)',
-      borderScrolled: 'rgba(255, 194, 209, 0.2)',
-      shadow: 'rgba(255, 194, 209, 0.08)',
-      shadowScrolled: 'rgba(255, 194, 209, 0.12)',
-      mobile: 'rgba(254, 248, 250, 0.95)',
+      background: 'rgba(224, 242, 254, 0.4)',
+      backgroundScrolled: 'rgba(224, 242, 254, 0.6)',
+      border: 'rgba(186, 230, 253, 0.15)',
+      borderScrolled: 'rgba(186, 230, 253, 0.2)',
+      shadow: 'rgba(186, 230, 253, 0.08)',
+      shadowScrolled: 'rgba(186, 230, 253, 0.12)',
+      mobile: 'rgba(240, 249, 255, 0.95)',
     },
     dark: {
       background: 'rgba(10, 15, 27, 0.4)',
       backgroundScrolled: 'rgba(10, 15, 27, 0.6)',
-      border: 'rgba(234, 190, 195, 0.1)',
-      borderScrolled: 'rgba(234, 190, 195, 0.15)',
+      border: 'rgba(56, 189, 248, 0.1)',
+      borderScrolled: 'rgba(56, 189, 248, 0.15)',
       shadow: 'rgba(0, 0, 0, 0.2)',
       shadowScrolled: 'rgba(0, 0, 0, 0.3)',
       mobile: 'rgba(10, 15, 27, 0.95)',
@@ -135,44 +130,44 @@ export const colors = {
   button: {
     primary: {
       light: {
-        background: '#EABEC3',
+        background: '#38BDF8',
         text: '#FFFFFF',
-        hover: '#D9A5AC',
-        shadow: 'rgba(234, 190, 195, 0.3)',
+        hover: '#0EA5E9',
+        shadow: 'rgba(56, 189, 248, 0.3)',
       },
       dark: {
-        background: '#EABEC3',
+        background: '#38BDF8',
         text: '#0A0F1B',
-        hover: '#FDD5DF',
-        shadow: 'rgba(234, 190, 195, 0.4)',
+        hover: '#7DD3FC',
+        shadow: 'rgba(56, 189, 248, 0.4)',
       },
     },
     secondary: {
       light: {
         background: 'rgba(255, 255, 255, 0.8)',
         text: '#1F2937',
-        border: '#EABEC3',
-        hover: '#FAE8ED',
+        border: '#38BDF8',
+        hover: '#E0F2FE',
       },
       dark: {
         background: 'rgba(31, 41, 55, 0.9)',
         text: '#FFFFFF',
-        border: '#374151',
-        hover: 'rgba(234, 190, 195, 0.1)',
+        border: '#38BDF8',
+        hover: 'rgba(56, 189, 248, 0.1)',
       },
     },
     outline: {
       light: {
         background: 'transparent',
-        text: '#C88B95',
-        border: '#EABEC3',
-        hover: '#FAE8ED',
+        text: '#0284C7',
+        border: '#38BDF8',
+        hover: '#E0F2FE',
       },
       dark: {
         background: '#1F2937',
-        text: '#EABEC3',
-        border: '#D9A5AC',
-        hover: 'rgba(234, 190, 195, 0.1)',
+        text: '#38BDF8',
+        border: '#0EA5E9',
+        hover: 'rgba(56, 189, 248, 0.1)',
       },
     },
   },
@@ -181,20 +176,20 @@ export const colors = {
   card: {
     light: {
       background: '#FFFFFF',
-      border: 'rgba(234, 190, 195, 0.3)',
+      border: 'rgba(56, 189, 248, 0.3)',
       shadow: 'rgba(0, 0, 0, 0.1)',
     },
     dark: {
       background: '#1F2937',
-      border: 'rgba(55, 65, 81, 0.3)',
+      border: 'rgba(56, 189, 248, 0.2)',
       shadow: 'rgba(0, 0, 0, 0.3)',
     },
   },
 
   // Special effects
   effects: {
-    glow: 'rgba(255, 194, 209, 0.3)',
-    dropShadow: 'rgba(234, 190, 195, 0.3)',
+    glow: 'rgba(186, 230, 253, 0.3)',
+    dropShadow: 'rgba(56, 189, 248, 0.3)',
     textShadow: 'rgba(0, 0, 0, 0.1)',
     blur: 'rgba(255, 255, 255, 0.1)',
   },
@@ -204,31 +199,30 @@ export const colors = {
     success: '#10B981',
     warning: '#F59E0B',
     error: '#EF4444',
-    info: '#3B82F6',
+    info: '#0EA5E9',
     neutral: '#6B7280',
   },
 
   // Special colors
   special: {
-    dragMe: '#EC4999',       // Hot pink for drag me star (rgb(236, 73, 153))
+    dragMe: '#38BDF8',       
     aurora: {
-      dark: '#FF94B4',       // Pink aurora for dark mode
+      dark: '#0EA5E9',      
       light: {
-        1: '#FBCFE8',        // Light pink aurora stop 1
-        2: '#FECDD3',        // Light pink aurora stop 2
-        3: '#FED7E2',        // Light pink aurora stop 3
+        1: '#BAE6FD',        
+        2: '#7DD3FC',        
+        3: '#E0F2FE',        
       }
     }
   },
 } as const;
 
-// Type definitions for better TypeScript support
+// Type definitions permanecen igual
 type ColorTheme = 'light' | 'dark';
 type ColorVariant = keyof typeof colors;
 
 export type { ColorTheme, ColorVariant };
 
-// Helper function to get theme-specific colors
 export const getThemeColors = (theme: ColorTheme) => ({
   background: colors.background[theme],
   text: colors.text[theme],

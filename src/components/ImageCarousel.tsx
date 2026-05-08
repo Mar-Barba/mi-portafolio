@@ -68,9 +68,9 @@ const ImageCarousel = ({ images, projectName }: ImageCarouselProps) => {
             className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-pink-300" 
             style={{ 
               backgroundColor: isDarkMode 
-                ? `${themeColors.colors.pink[800]}CC` // 80% opacity with hex 
-                : `${themeColors.colors.pink[400]}CC`, // 80% opacity with hex
-              color: isDarkMode ? themeColors.colors.pink[100] : themeColors.colors.dark[700]
+                ? `${themeColors.colors.sky[800]}CC` // 80% opacity with hex 
+                : `${themeColors.colors.sky[400]}CC`, // 80% opacity with hex
+              color: isDarkMode ? themeColors.colors.sky[100] : themeColors.colors.dark[700]
             } as React.CSSProperties}
             aria-label="Previous image"
           >
@@ -82,9 +82,9 @@ const ImageCarousel = ({ images, projectName }: ImageCarouselProps) => {
             className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full shadow-lg transition-all hover:scale-110 focus:outline-none focus:ring-2 focus:ring-pink-300" 
             style={{ 
               backgroundColor: isDarkMode 
-                ? `${themeColors.colors.pink[800]}CC` // 80% opacity with hex 
-                : `${themeColors.colors.pink[400]}CC`, // 80% opacity with hex
-              color: isDarkMode ? themeColors.colors.pink[100] : themeColors.colors.dark[700]
+                ? `${themeColors.colors.sky[800]}CC` // 80% opacity with hex 
+                : `${themeColors.colors.sky[400]}CC`, // 80% opacity with hex
+              color: isDarkMode ? themeColors.colors.sky[100] : themeColors.colors.dark[700]
             } as React.CSSProperties}
             aria-label="Next image"
           >
